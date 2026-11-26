@@ -15,7 +15,7 @@ import sys
 ENTRY = (
     "The 800-Millisecond Delay \u2014 hit single "
     "'That Note Was for the Last Song' \u2014 "
-    "the drummer still hasn't heard the downbeat."
+    "the drummer still hasn't heard the first downbeat."
 )
 
 MAX_CHARS = 200
